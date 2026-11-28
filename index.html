@@ -38,6 +38,13 @@
                 <a href="#costos">Costos del juego</a>
             </li>
             <br>
+            <li>
+                <a href="#opiniones">Opiniones</a>
+            </li>
+            <br>
+            <li>
+                <a href="#pie">Pie de Pagina</a>
+            </li>
         </ul>
     </section>
     <br><br><br><br><br>
@@ -180,7 +187,38 @@
         </table>
         <a href="#indice">Indice</a>
     </section>
-    <footer></footer>
+    <hr>
+    <section>
+        <h3 id="opiniones">Opiniones</h3>
+        <br>
+        <form action="/formulario" method="get"> 
+            <!--El metodo get sirve para llevar el formulario en el URL-->
+            <!--El metodo post sirve para llevar el formulario por medio del codigo en los heads-->
+            <label for="nombre">Nombre</label>
+            <input type="text" id = "nombre" name="nombre" placeholder="Nombre">
+            <!--Recuerda que siempre poner el "name"--> 
+            <br><br>
+            <label for="apellido">Apellido</label>
+            <input type="text" id="apellido" name="apellido" placeholder="Apellido">
+            <br><br>
+            <label for="comentario">Comentario</label>
+            <br>
+            <textarea rows="8" name="comentario" id="comentario" placeholder="Ingresa tu comentario"></textarea>
+            <br>
+            <button type="submit">Enviar</button>
+            <br><br><br>
+            <a href="#indice">Indice</a>
+            <br><br><br><br><br>
+        </form>
+    </section>
+    <hr>
+    <footer>
+        <h4 id="pie">Pie de pagina</h4>
+        <p>Nombre: Said Emiliano martinez Romero</p>
+        <p>Fecha: Sabado 28 de Noviembre 2026</p>
+        <a href="#indice">Indice</a>
+    </footer>
+    <br><br>
 
 </body>
 </html>
